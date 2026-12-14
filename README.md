@@ -12,7 +12,8 @@ but it is often paired with Synaptics' vector arithmetic coprocessor, Hydra.
 ---
 
 Until recently, Chimera and Hydra were proprietary technologies that were never described in public, even
-though they have shipped billions of units and there is a good chance that you have Chimera and Hydra processors
+though they have shipped billions of units over many years,
+and there is a good chance that you have Chimera and Hydra processors
 right now inside your phone, car, or laptop. (Or soon, possibly in the fingertips of your own personal robot.)
 As the market for Synaptics touch chips has broadened, and more and more
 people are interested in programming Synaptics touch chips, we have decided to open up these architectures to the
@@ -31,7 +32,7 @@ have to wait for a future phase.
 Chimera and Hydra are named after ancient Greek mythological creatures. The [Chimera](https://en.wikipedia.org/wiki/Chimera_%28mythology%29)
 was a beast assembled from the parts of several animals; the Chimera CPU similarly draws from and combines the
 computer architecture traditions of RISC, CISC, DSP, and MCUs. The [Hydra](https://en.wikipedia.org/wiki/Lernaean_Hydra)
-was a serpent with many identical snakelike heads; the Hydra coprocessor likewise chews on many vector elements together.
+was a serpent-like monster with many identical snake heads; the Hydra coprocessor likewise chews on many vector elements together.
 
 <img src='doc/synaptics-chimera-image.png' alt='Chimera drawing' width='300'> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src='doc/synaptics-hydra-image.png' alt='Hydra drawing' width='300'>
 
@@ -70,6 +71,8 @@ And possibly, eventually:
 
 * The presentation _An Introduction to the Chimera 4.2 Architecture_, an MS PowerPoint (or PDF) deck of ~1700 slides.
 * Chimera's compiler and simulator, header files, and sample firmware.
+
+---
 
 Questions, inquiries, and comments are always welcome!
 
